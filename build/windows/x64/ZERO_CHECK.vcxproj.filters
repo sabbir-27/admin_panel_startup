@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\assets\ecom_startup_code\ecom_startup_code\client_side\admin_panal_startup\build\windows\x64\CMakeFiles\15285dfa9f4cbe65f0e4f90599cb5cc9\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{5DD5B05A-40C9-3B7C-A89C-0BFB34D94156}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

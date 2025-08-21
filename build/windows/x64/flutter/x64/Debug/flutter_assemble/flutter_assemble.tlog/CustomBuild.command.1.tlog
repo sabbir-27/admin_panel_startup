@@ -1,0 +1,28 @@
+^D:\ASSETS\ECOM_STARTUP_CODE\ECOM_STARTUP_CODE\CLIENT_SIDE\ADMIN_PANAL_STARTUP\BUILD\WINDOWS\X64\CMAKEFILES\165CB8D6E2067D6DD16E416B7D8ED5E5\FLUTTER_WINDOWS.DLL.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Preview\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E env FLUTTER_ROOT=D:\flutter\src\flutter PROJECT_DIR=D:\assets\ecom_startup_code\ecom_startup_code\client_side\admin_panal_startup FLUTTER_ROOT=D:\flutter\src\flutter FLUTTER_EPHEMERAL_DIR=D:\assets\ecom_startup_code\ecom_startup_code\client_side\admin_panal_startup\windows\flutter\ephemeral PROJECT_DIR=D:\assets\ecom_startup_code\ecom_startup_code\client_side\admin_panal_startup FLUTTER_TARGET=D:\assets\ecom_startup_code\ecom_startup_code\client_side\admin_panal_startup\lib\main.dart DART_DEFINES=RkxVVFRFUl9WRVJTSU9OPTMuMzIuNQ==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049ZmNmMmMxMTU3Mg==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049ZGQ5M2RlNmZiMQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My44LjE= DART_OBFUSCATION=false TRACK_WIDGET_CREATION=true TREE_SHAKE_ICONS=false PACKAGE_CONFIG=D:\assets\ecom_startup_code\ecom_startup_code\client_side\admin_panal_startup\.dart_tool\package_config.json D:/flutter/src/flutter/packages/flutter_tools/bin/tool_backend.bat windows-x64 Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\ASSETS\ECOM_STARTUP_CODE\ECOM_STARTUP_CODE\CLIENT_SIDE\ADMIN_PANAL_STARTUP\BUILD\WINDOWS\X64\CMAKEFILES\F3ACF7D4DA1E5E8E91E5676C680F24C7\FLUTTER_ASSEMBLE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\ASSETS\ECOM_STARTUP_CODE\ECOM_STARTUP_CODE\CLIENT_SIDE\ADMIN_PANAL_STARTUP\WINDOWS\FLUTTER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Preview\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/assets/ecom_startup_code/ecom_startup_code/client_side/admin_panal_startup/windows -BD:/assets/ecom_startup_code/ecom_startup_code/client_side/admin_panal_startup/build/windows/x64 --check-stamp-file D:/assets/ecom_startup_code/ecom_startup_code/client_side/admin_panal_startup/build/windows/x64/flutter/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

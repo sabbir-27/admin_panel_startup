@@ -1,0 +1,84 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxproj", "{0F6B7FB8-D6FD-3314-B1C1-4DCB2C7E04F2}"
+	ProjectSection(ProjectDependencies) = postProject
+		{082CCD12-FD53-3E03-B42D-F754845C3DDD} = {082CCD12-FD53-3E03-B42D-F754845C3DDD}
+		{48F3EE8F-5001-3816-8600-A42AD3B08323} = {48F3EE8F-5001-3816-8600-A42AD3B08323}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "INSTALL", "INSTALL.vcxproj", "{A5B39679-5352-38A4-ACF9-49308384E32A}"
+	ProjectSection(ProjectDependencies) = postProject
+		{0F6B7FB8-D6FD-3314-B1C1-4DCB2C7E04F2} = {0F6B7FB8-D6FD-3314-B1C1-4DCB2C7E04F2}
+		{082CCD12-FD53-3E03-B42D-F754845C3DDD} = {082CCD12-FD53-3E03-B42D-F754845C3DDD}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "..\..\\ZERO_CHECK.vcxproj", "{082CCD12-FD53-3E03-B42D-F754845C3DDD}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "file_selector_windows_plugin", "file_selector_windows_plugin.vcxproj", "{48F3EE8F-5001-3816-8600-A42AD3B08323}"
+	ProjectSection(ProjectDependencies) = postProject
+		{082CCD12-FD53-3E03-B42D-F754845C3DDD} = {082CCD12-FD53-3E03-B42D-F754845C3DDD}
+		{CD0F7D02-62F2-3FBB-ADD5-7E7A15186932} = {CD0F7D02-62F2-3FBB-ADD5-7E7A15186932}
+		{8C970D00-0F0B-3F61-BBD0-1A3C646FC483} = {8C970D00-0F0B-3F61-BBD0-1A3C646FC483}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "flutter_assemble", "..\..\flutter\flutter_assemble.vcxproj", "{CD0F7D02-62F2-3FBB-ADD5-7E7A15186932}"
+	ProjectSection(ProjectDependencies) = postProject
+		{082CCD12-FD53-3E03-B42D-F754845C3DDD} = {082CCD12-FD53-3E03-B42D-F754845C3DDD}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "flutter_wrapper_plugin", "..\..\flutter\flutter_wrapper_plugin.vcxproj", "{8C970D00-0F0B-3F61-BBD0-1A3C646FC483}"
+	ProjectSection(ProjectDependencies) = postProject
+		{082CCD12-FD53-3E03-B42D-F754845C3DDD} = {082CCD12-FD53-3E03-B42D-F754845C3DDD}
+		{CD0F7D02-62F2-3FBB-ADD5-7E7A15186932} = {CD0F7D02-62F2-3FBB-ADD5-7E7A15186932}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Profile|x64 = Profile|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0F6B7FB8-D6FD-3314-B1C1-4DCB2C7E04F2}.Debug|x64.ActiveCfg = Debug|x64
+		{0F6B7FB8-D6FD-3314-B1C1-4DCB2C7E04F2}.Debug|x64.Build.0 = Debug|x64
+		{0F6B7FB8-D6FD-3314-B1C1-4DCB2C7E04F2}.Profile|x64.ActiveCfg = Profile|x64
+		{0F6B7FB8-D6FD-3314-B1C1-4DCB2C7E04F2}.Profile|x64.Build.0 = Profile|x64
+		{0F6B7FB8-D6FD-3314-B1C1-4DCB2C7E04F2}.Release|x64.ActiveCfg = Release|x64
+		{0F6B7FB8-D6FD-3314-B1C1-4DCB2C7E04F2}.Release|x64.Build.0 = Release|x64
+		{A5B39679-5352-38A4-ACF9-49308384E32A}.Debug|x64.ActiveCfg = Debug|x64
+		{A5B39679-5352-38A4-ACF9-49308384E32A}.Profile|x64.ActiveCfg = Profile|x64
+		{A5B39679-5352-38A4-ACF9-49308384E32A}.Release|x64.ActiveCfg = Release|x64
+		{082CCD12-FD53-3E03-B42D-F754845C3DDD}.Debug|x64.ActiveCfg = Debug|x64
+		{082CCD12-FD53-3E03-B42D-F754845C3DDD}.Debug|x64.Build.0 = Debug|x64
+		{082CCD12-FD53-3E03-B42D-F754845C3DDD}.Profile|x64.ActiveCfg = Profile|x64
+		{082CCD12-FD53-3E03-B42D-F754845C3DDD}.Profile|x64.Build.0 = Profile|x64
+		{082CCD12-FD53-3E03-B42D-F754845C3DDD}.Release|x64.ActiveCfg = Release|x64
+		{082CCD12-FD53-3E03-B42D-F754845C3DDD}.Release|x64.Build.0 = Release|x64
+		{48F3EE8F-5001-3816-8600-A42AD3B08323}.Debug|x64.ActiveCfg = Debug|x64
+		{48F3EE8F-5001-3816-8600-A42AD3B08323}.Debug|x64.Build.0 = Debug|x64
+		{48F3EE8F-5001-3816-8600-A42AD3B08323}.Profile|x64.ActiveCfg = Profile|x64
+		{48F3EE8F-5001-3816-8600-A42AD3B08323}.Profile|x64.Build.0 = Profile|x64
+		{48F3EE8F-5001-3816-8600-A42AD3B08323}.Release|x64.ActiveCfg = Release|x64
+		{48F3EE8F-5001-3816-8600-A42AD3B08323}.Release|x64.Build.0 = Release|x64
+		{CD0F7D02-62F2-3FBB-ADD5-7E7A15186932}.Debug|x64.ActiveCfg = Debug|x64
+		{CD0F7D02-62F2-3FBB-ADD5-7E7A15186932}.Debug|x64.Build.0 = Debug|x64
+		{CD0F7D02-62F2-3FBB-ADD5-7E7A15186932}.Profile|x64.ActiveCfg = Profile|x64
+		{CD0F7D02-62F2-3FBB-ADD5-7E7A15186932}.Profile|x64.Build.0 = Profile|x64
+		{CD0F7D02-62F2-3FBB-ADD5-7E7A15186932}.Release|x64.ActiveCfg = Release|x64
+		{CD0F7D02-62F2-3FBB-ADD5-7E7A15186932}.Release|x64.Build.0 = Release|x64
+		{8C970D00-0F0B-3F61-BBD0-1A3C646FC483}.Debug|x64.ActiveCfg = Debug|x64
+		{8C970D00-0F0B-3F61-BBD0-1A3C646FC483}.Debug|x64.Build.0 = Debug|x64
+		{8C970D00-0F0B-3F61-BBD0-1A3C646FC483}.Profile|x64.ActiveCfg = Profile|x64
+		{8C970D00-0F0B-3F61-BBD0-1A3C646FC483}.Profile|x64.Build.0 = Profile|x64
+		{8C970D00-0F0B-3F61-BBD0-1A3C646FC483}.Release|x64.ActiveCfg = Release|x64
+		{8C970D00-0F0B-3F61-BBD0-1A3C646FC483}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E471626-FDD9-3D26-8DC8-B46A3C37ACCE}
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal
